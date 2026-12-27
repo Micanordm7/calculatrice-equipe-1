@@ -76,7 +76,10 @@ elif choix == "4":
     # Attention : si b vaut 0, affichez un message d'erreur
     # au lieu de faire le calcul (utilisez un if).
     # -----------------------------------------------------------
-    print("Division : pas encore programmée.")
+    if b==0:
+    	print("division par 0 impossible")
+    else:
+    	print("Division :.", a/b)
 
 
 else:
