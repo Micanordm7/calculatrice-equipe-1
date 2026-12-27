@@ -47,7 +47,7 @@ if choix == "1":
     # Remplacez la ligne print ci-dessous par le calcul de a + b
     # et affichez le résultat.
     # -----------------------------------------------------------
-    print("Addition : pas encore programmée.")
+    print("Addition :", a+b)
 
 
 elif choix == "2":
@@ -56,7 +56,7 @@ elif choix == "2":
     # Remplacez la ligne print ci-dessous par le calcul de a - b
     # et affichez le résultat.
     # -----------------------------------------------------------
-    print("Soustraction : pas encore programmée.")
+    print("Soustraction : ", a-b)
 
 
 elif choix == "3":
